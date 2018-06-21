@@ -15,10 +15,10 @@ The 'Stats' page will aggregate all the player stats and show them as a leaderbo
 
 The code structure of this page is:
 
-Scaffold
-- AppBar
-- PageView
-  - Games page
-  - Team page
-  - Stats page
-- BottomNavigationBar
+- Scaffold
+  - AppBar
+  - PageView
+    - Games page
+    - Team page
+    - Stats page
+  - BottomNavigationBar
