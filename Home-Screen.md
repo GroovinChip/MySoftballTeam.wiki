@@ -9,6 +9,10 @@ The 'Team' page will show all team members that the user has added. Tapping on a
 
 The 'Stats' page will aggregate all the player stats and show them as a leaderboard. The user will be able to filter the leaderboard by stat.
 
+
+***
+
+
 The code structure of this page is:
 
 Scaffold
